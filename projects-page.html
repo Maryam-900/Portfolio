@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Maryam Ishfaq</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects-page.css">
+</head>
+<body class="dark">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <div class="nav-content">
+                <div class="logo">MI</div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-page.html">About</a></li>
+                    <li><a href="skills-page.html">Skills</a></li>
+                    <li><a href="projects-page.html" class="active">Projects</a></li>
+                    <li><a href="experience-page.html">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-icons">
+                    <a href="https://github.com/Maryam-900" target="_blank" class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/maryam-ishfaq" target="_blank" class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <button id="themeToggle" class="icon-btn">
+                        <svg id="sunIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg id="moonIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Projects Page Content -->
+    <main class="projects-page">
+        <!-- Projects Hero Section -->
+        <section class="projects-hero">
+            <div class="container">
+                <div class="portfolio-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    PORTFOLIO
+                </div>
+                <h1 class="projects-hero-title">
+                    <span class="selected-word">Selected</span>
+                    <span class="projects-word">Projects</span>
+                </h1>
+                <p class="projects-hero-subtitle">A curated showcase of engineering challenges, from architectural design to full-stack implementation.</p>
+            </div>
+        </section>
+
+        <!-- Spotlight Section -->
+        <section class="spotlight-section">
+            <div class="container">
+                <h2 class="spotlight-title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    Spotlight
+                </h2>
+                
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card featured">
+                        <div class="project-tags">
+                            <span class="tag tag-mobile">MOBILE</span>
+                            <span class="tag tag-featured">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                FEATURED
+                            </span>
+                        </div>
+                        <div class="project-image">
+                            <img src="Task managment.jpeg" alt="Task Management App">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Task Management App</h3>
+                            <p class="project-description">Task Management App is a Flutter-based productivity application designed to help users efficiently organize, track, and manage tasks through reminders, progress visualization, theme customization, and file sharing, while demonstrating practical implementation of UI/UX design, state management, and mobile application architecture.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card featured">
+                        <div class="project-tags">
+                            <span class="tag tag-web">WEB</span>
+                            <span class="tag tag-featured">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                FEATURED
+                            </span>
+                        </div>
+                        <div class="project-image">
+                            <img src="Weather Data.PNG" alt="Weather Dashboard">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Weather Dashboard</h3>
+                            <p class="project-description">Weather Data Fetcher & Display is a Node.js-based application that integrates the Open-Meteo API to fetch live weather data, stores it locally using the fs module, and serves dynamic content through an HTTP server while demonstrating asynchronous programming, Event Loop behavior, and non-blocking I/O in real-world execution.</p>
+                            <div class="project-tech">
+                                <span>Node.js</span>
+                                <span>JavaScript</span>
+                                <span>API Integration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Projects Section -->
+        <section class="other-projects-section">
+            <div class="container">
+                <h2 class="other-projects-title">Other Projects</h2>
+                
+                <div class="other-projects-grid">
+                    <!-- CGPA Calculator -->
+                    <div class="project-card">
+                        <div class="project-tags">
+                            <span class="tag tag-mobile">MOBILE</span>
+                        </div>
+                        <div class="project-image">
+                            <img src="CGPA.jpeg" alt="CGPA Calculator">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">CGPA Calculator</h3>
+                            <p class="project-description">Student-focused mobile application for calculating and tracking academic performance with semester-wise breakdown.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- POS System -->
+                    <div class="project-card">
+                        <div class="project-tags">
+                            <span class="tag tag-mobile">MOBILE</span>
+                        </div>
+                        <div class="project-image">
+                            <img src="POS.jpeg" alt="POS System">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">POS System</h3>
+                            <p class="project-description">Smart POS & Full Inventory Management App is a production-ready Flutter application built with an offline-first architecture using SQLite, featuring POS billing, inventory and stock control, customer ledger management, reporting modules, secure authentication, automated data synchronization, and cloud backup integration to simulate real-world enterprise business operations.</p>
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>SQlite</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Restaurant Management -->
+                    <div class="project-card">
+                        <div class="project-tags">
+                            <span class="tag tag-web">WEB</span>
+                        </div>
+                        <div class="project-image">
+                            <img src="Resturant.PNG" alt="Restaurant Management">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Restaurant Management</h3>
+                            <p class="project-description">Comprehensive restaurant management and online food ordering system featuring secure user authentication, category-based interactive menu, smart cart with real-time pricing (tax & delivery), order customization, favorites system, real-time order tracking, and a role-based admin dashboard for menu management, order processing, kitchen workflow optimization, and revenue analytics.</p>
+                            <div class="project-tech">
+                                <span>Laravel</span>
+                                <span>Blade Template</span>
+                                <span>MySQlite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beyond the Portfolio Section -->
+        <section class="beyond-section">
+            <div class="container">
+                <div class="beyond-card">
+                    <h2 class="beyond-title">Beyond the Portfolio</h2>
+                    <p class="beyond-description">Explore a deeper look into my development process, experimental scripts, and open-source contributions on GitHub.</p>
+                    <a href="https://github.com/Maryam-900" target="_blank" class="explore-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                        Explore Repositories
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h2 class="footer-name">Maryam Ishfaq</h2>
+                    <p class="footer-tagline">Focusing on the convergence of software engineering paradigms and intuitive digital experiences.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/Maryam-900" target="_blank" class="footer-social-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/maryam-ishfaq" target="_blank" class="footer-social-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-center">
+                    <h3 class="footer-heading">NAVIGATION</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-page.html">About</a></li>
+                        <li><a href="skills-page.html">Skills</a></li>
+                        <li><a href="projects-page.html">Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-right">
+                    <h3 class="footer-heading">DIRECT ACCESS</h3>
+                    <ul class="footer-contact">
+                        <li><span class="contact-label">Mail</span></li>
+                        <li><span class="contact-label">Phone</span></li>
+                        <li><span class="contact-label">Pakistan</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 MARYAM ISHFAQ</p>
+                <p class="footer-made">MADE WITH ❤️</p>
+                <p class="footer-tech">TSX + GSL</p>
+                <button class="footer-back-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    BACK TO TOP ↑
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <script src="script.js"></script>
+    <script src="projects-page.js"></script>
+</body>
+</html>

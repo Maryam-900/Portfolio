@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryam Ishfaq - Software Engineer Portfolio</title>
+    <meta name="description" content="Software Engineering student with practical experience in mobile application development and web technologies. Experienced in Flutter, Dart, React Native, and modern frontend tools.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader"></div>
+        <p class="loader-text">Loading...</p>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <div class="nav-content">
+                <div class="logo">MI</div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="about-page.html">About</a></li>
+                    <li><a href="skills-page.html">Skills</a></li>
+                    <li><a href="projects-page.html">Projects</a></li>
+                    <li><a href="experience-page.html">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-icons">
+                    <a href="https://github.com/Maryam-900" target="_blank" class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/maryam-ishfaq" target="_blank" class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <button id="themeToggle" class="icon-btn">
+                        <svg id="sunIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg id="moonIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="canvas-container"></div>
+        <div class="container hero-content">
+            <div class="badge">🎓 SOFTWARE ENGINEERING INTERN</div>
+            <h1 class="hero-title">
+                <span class="name-first">MARYAM</span><br>
+                <span class="name-last" id="typedText">ISHFAQ</span>
+                <span class="cursor" id="cursor">|</span>
+            </h1>
+            <p class="hero-subtitle">Software Engineering student with practical experience in mobile application development and web technologies. Experienced as a Mobile App Development Intern, working with Flutter and modern frontend tools to build user-focused applications.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">EXPLORE WORK →</a>
+                <a href="Maryam Ishfaq1 - CV.pdf" download="Maryam_Ishfaq_CV.pdf" class="btn btn-secondary">⬇ DOWNLOAD CV</a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="avatar-container">
+                        <div class="avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                                <path d="M7 8l3 3-3 3"></path>
+                                <line x1="11" y1="14" x2="15" y2="14"></line>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Software Engineering Student</h3>
+                    <p>Software Engineering student with practical experience in mobile application development and web technologies. Experienced as a Mobile App Development Intern, working with Flutter and modern frontend tools to build user-focused applications.</p>
+                    <p>Passionate about building scalable, clean, and efficient software solutions. Strong experience in HTML, CSS, and project tracking using Jira. Focused on creating intuitive user experiences and solving real-world problems through technology.</p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Technologies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Years</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Focus Section -->
+    <section id="focus" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Focus</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">A precise breakdown of my core competencies and specialized areas in the software engineering landscape.</p>
+            </div>
+            <div class="focus-container">
+                <!-- Top Row: 3 columns -->
+                <div class="focus-row-top">
+                    <!-- Large Left Card -->
+                    <div class="focus-card focus-card-large-left">
+                        <div class="focus-category">ENGINEERING</div>
+                        <div class="focus-dots">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <h3 class="focus-title">Frontend Development</h3>
+                        <p class="focus-description">Building modern, interactive user interfaces with React, TypeScript, and Tailwind CSS.</p>
+                    </div>
+                    
+                    <!-- Small Top Card -->
+                    <div class="focus-card focus-card-small-top">
+                        <div class="focus-category">CORE</div>
+                        <h3 class="focus-title">Software...</h3>
+                        <p class="focus-description">Developing robust and scalable software solution...</p>
+                    </div>
+                    
+                    <!-- Large Right Card -->
+                    <div class="focus-card focus-card-large-right">
+                        <div class="focus-category">DESIGN</div>
+                        <h3 class="focus-title">UI/UX...</h3>
+                        <p class="focus-description">Translating complex designs into pixel-perfect,...</p>
+                    </div>
+                </div>
+                
+                <!-- Bottom Row: Four Equal Cards -->
+                <div class="focus-row-bottom">
+                    <div class="focus-card focus-card-bottom">
+                        <div class="focus-category">ARCHITECTURE</div>
+                        <h3 class="focus-title">System...</h3>
+                        <p class="focus-description">Applying Software Engineering principles to...</p>
+                    </div>
+                    <div class="focus-card focus-card-bottom">
+                        <div class="focus-category">CONNECTIVITY</div>
+                        <h3 class="focus-title">API Integration</h3>
+                        <p class="focus-description">Connecting frontend applications with backend...</p>
+                    </div>
+                    <div class="focus-card focus-card-bottom">
+                        <div class="focus-category">LAYOUT</div>
+                        <h3 class="focus-title">Responsive...</h3>
+                        <p class="focus-description">Ensuring consistent and beautiful user experiences...</p>
+                    </div>
+                    <div class="focus-card focus-card-bottom">
+                        <div class="focus-category">MOBILE</div>
+                        <h3 class="focus-title">Mobile Dev...</h3>
+                        <p class="focus-description">Creating cross-platform mobile applications...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt"></section>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </span>
+                        <span class="skill-name">C++</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Java</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Python</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Dart</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Flutter</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 1v6m0 6v6"></path>
+                                <path d="M1 12h6m6 0h6"></path>
+                            </svg>
+                        </span>
+                        <span class="skill-name">React Native</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </span>
+                        <span class="skill-name">HTML/CSS</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                            </svg>
+                        </span>
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Firebase</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                            </svg>
+                        </span>
+                        <span class="skill-name">MySQL</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="9" y1="21" x2="9" y2="9"></line>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Jira</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <line x1="3" y1="12" x2="9" y2="12"></line>
+                                <line x1="15" y1="12" x2="21" y2="12"></line>
+                                <line x1="12" y1="3" x2="12" y2="9"></line>
+                                <line x1="12" y1="15" x2="12" y2="21"></line>
+                            </svg>
+                        </span>
+                        <span class="skill-name">Git</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="3d">3D</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">🏥</div>
+                    <div class="project-content">
+                        <h3>Smart POS & Inventory Management System</h3>
+                        <p>Production-ready POS and inventory management mobile application with offline-first architecture, billing system, and customer ledger tracking.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">SQLite</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Maryam-900" class="project-link">Code</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">🌤️</div>
+                    <div class="project-content">
+                        <h3>Weather Data Fetcher & Display</h3>
+                        <p>Node.js project to fetch weather data from Open-Meteo API with asynchronous operations, event loop handling, and dynamic web interface.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API Integration</span>
+                            <span class="tag">HTTP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Maryam-900" class="project-link">Code</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">🍽️</div>
+                    <div class="project-content">
+                        <h3>Rustic Eats - Restaurant Management</h3>
+                        <p>Full-stack web application for online food ordering with customer menu browsing, cart management, order tracking, and AI-powered chatbot support.</p>
+                        <div class="tech-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">AI Chatbot</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Maryam-900" class="project-link">Code</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">🧮</div>
+                    <div class="project-content">
+                        <h3>CGPA Calculator App</h3>
+                        <p>Flutter-based academic calculator with clean UI for accurate GPA calculations and semester tracking.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Mobile UI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Maryam-900" class="project-link">Code</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">📋</div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Productivity-focused mobile application with task creation, editing, progress tracking, notifications, and daily reminders for a customizable user experience.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Notifications</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Maryam-900" class="project-link">Code</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Frontend Development Intern (Remote)</h3>
+                                <p class="company">Langify Solution Lahore - Mobile App Development</p>
+                            </div>
+                            <span class="period">June 2025 - August 2025</span>
+                        </div>
+                        <p class="description">Developed mobile applications using Flutter, Dart, and React Native. Built a Beauty Salon mobile app based on client requirements. Integrated Firebase authentication for secure login. Worked with AI-based features for enhanced app interaction. Used VS Code for development and debugging.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">React Native</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Bachelor of Science in Software Engineering</h3>
+                                <p class="company">COMSATS University Islamabad, Vehari Campus</p>
+                            </div>
+                            <span class="period">2023 - 2027 (Expected)</span>
+                        </div>
+                        <p class="description">Pursuing a comprehensive degree in Software Engineering with focus on mobile and web development, software architecture, and modern development practices.</p>
+                        <div class="achievements">
+                            <p><strong>Key Areas:</strong></p>
+                            <ul>
+                                <li>Mobile Application Development</li>
+                                <li>Web Technologies & Frameworks</li>
+                                <li>Software Architecture & Design</li>
+                                <li>Database Management Systems</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Intermediate (ICS)</h3>
+                                <p class="company">Vehari Degree College, Vehari</p>
+                            </div>
+                            <span class="period">2021 - 2023</span>
+                        </div>
+                        <p class="description">Completed Intermediate in Computer Science with strong foundation in programming and mathematics.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Matriculation</h3>
+                                <p class="company">MC Girls High School, Vehari</p>
+                            </div>
+                            <span class="period">2019 - 2021</span>
+                        </div>
+                        <p class="description">Completed secondary education with focus on science subjects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">Have a project in mind or want to collaborate? Feel free to reach out!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <p class="contact-label">Email</p>
+                            <p class="contact-value">maryamrao2288@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <p class="contact-label">Phone</p>
+                            <p class="contact-value">03321311992</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <p class="contact-label">Location</p>
+                            <p class="contact-value">Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🔗</div>
+                        <div>
+                            <p class="contact-label">LinkedIn</p>
+                            <p class="contact-value">linkedin.com/in/maryam-ishfaq</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💻</div>
+                        <div>
+                            <p class="contact-label">GitHub</p>
+                            <p class="contact-value">github.com/Maryam-900</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                    <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+                    <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p id="formStatus" style="margin-top: 1rem; display: none;"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">MI</h3>
+                    <p>Software Engineering student passionate about building scalable, clean, and efficient software solutions through modern technologies.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/Maryam-900" target="_blank" class="social-icon">GitHub</a>
+                        <a href="https://linkedin.com/in/maryam-ishfaq" target="_blank" class="social-icon">LinkedIn</a>
+                        <a href="mailto:maryamrao2288@gmail.com" class="social-icon">Email</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Maryam Ishfaq. Built with ❤️ using HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
